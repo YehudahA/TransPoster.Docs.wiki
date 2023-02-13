@@ -12,6 +12,15 @@ In Stops/Index, the user alerted about it.
 
 ![image](https://user-images.githubusercontent.com/12732432/218423831-5bd93acf-cc5d-4b1a-a202-f4909940dac7.png)
 
+### Mandatory fields
+- `OperatorId`
+- `MaintainerId`
+- `SecondaryLang`
+- `StructureType`
+- `PosterType`
+
+
+
 ## Stop Update
 
 At 22/01/2023, the user updated the mandatory data, through Stops/Details of through bulk insert.
