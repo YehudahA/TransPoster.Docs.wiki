@@ -25,6 +25,7 @@ Note: The GTFS Defines when the bus stops at the platforms. In the `StopId` fiel
 
 #### Data Normalization
 
-In out GTFS database, we keep the original schema. But in App database, we normalize the data into this inheritance:
+In out GTFS database, we keep the original schema. But in App database, we normalize the data into inheritance.
+Let see the Stops.cs diagram.
 
-When we transform the table above into this structure, stops 1, 2, 3, 4 are `MainStops`, while `platforms` 31, 32,33 are `SubStops`.
+When we transform the table above into normalized structure, stops 1, 2, 3, 4 are `MainStops`, while `platforms` 31, 32,33 are `SubStops`.
