@@ -1,6 +1,6 @@
 Sometimes, a station becomes too crowded because too many routes pass through it. There is no room for all the people to wait at the same stop.
 
-The solution is split the stop to sub stops (typically sheds, but not always). several stops are installed, side by side. Each route stops at a specific sub stops.
+The solution is split the stop to sub stops (typically sheds, but not always). several stops are installed, side by side and each route stops at a specific sub stops.
 
 Separate posters are produced for each shed.
 
