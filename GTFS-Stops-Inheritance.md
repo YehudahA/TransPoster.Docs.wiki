@@ -16,7 +16,7 @@
 
 - Stops 1,2,3 are regular stops. Their `ParentStation` is null. `LocationType = 0`.
 - Stop 4 is a central station. So `ParentStation` is null. `LocationType = 1`.
-- Stop 31,32,33 are child platforms of stop 4. So `ParentStation = 4`, `LocationType = 1`.
+- Stop 31,32,33 are child platforms of stop 4. So `ParentStation = 4`, `LocationType = 0`.
 
 Note: Child platofrms shares `StopCode`, `StopName`, `Lat`, `Lon` with their parent.
 The platform number of each platform, included in `StopDesc` column after the keyword `רציף`. For example: stop 32 is platform 2.
