@@ -26,6 +26,7 @@ Create same file within `WinService `project.
 Run the scripts within `Transposter/Models/Migrations/GTFS Database` in this order:
 - `create db.sql`
 - `Copy curr tables.sql`
+- Changes Schema
 - other scripts in the folder. Order is not matter.
 
 ### Load GTFS Data
@@ -38,6 +39,7 @@ Run the WinService project, and wait a few minutes, until the console writes thi
 Run the scripts within `Transposter/Models/Migrations/App Database` in this order:
 - `_Initial.sql`
 - `Initial Data.sql`
+- All other migration scripts
 
 ### Run the project
 
