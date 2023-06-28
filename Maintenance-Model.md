@@ -1,9 +1,6 @@
 Because of a lot of mistakes (my own, as well as others), I re-read the documents.
 
-A small note: For convenience, I suggest using internally shortened name for `workOrder`, like a `Work` or `Action`, to avoid spelling errors such as replacing `workOrder` with `workorder`, etc.
-What do you think? Komla?
-
-Let try to use `Action`.
+A small note: For convenience, I shorten the term `workOrder` to 'Action`, to avoid spelling errors such as replacing `workOrder` with `workorder`, etc.
 Note that currently is for internally using only. The user expects to see the term "Work Order".
 
 ### Event fields are:
