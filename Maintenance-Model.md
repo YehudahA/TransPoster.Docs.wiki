@@ -13,9 +13,9 @@ Note that currently is for internally using only. The user expects to see the te
 - Scheduled date (nullable)
 - Maintainer (reference to `maintainers` table)
 - Comments
-- Close Date
 - Create Date (Auto generated value, without UI)
 - Creator (user. Auto generated value, without UI)
+- Last Change (reference to `EventStatusChanges` table)
 
 Note: there is no deadline column in events table.
 The deadline is auto calculated by `Schedule date` + `Evnt.EventType.Deadline`.
@@ -47,10 +47,15 @@ The files are saved in the file system, but there is also a table to manage them
 - Upload date
 - Path (local path in the file system)
 
+#### Event Status History
+- EventId
+- Status
+- Change Date
+- Comments
 
 ### Config tables
 
 #### Event types
 - Name
 - Deadline days (int)
-- 
+- Extend Deadline (bool. Extends the deadline if there are a lot of actions in the event)
