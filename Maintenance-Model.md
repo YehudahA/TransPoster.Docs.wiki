@@ -3,7 +3,7 @@ Because of a lot of mistakes (my own, as well as others), I re-read the document
 A small note: For convenience, I shorten the term `workOrder` to `Action`, to avoid spelling errors such as replacing `workOrder` with `workorder`, etc.
 Note that currently is for internally using only. The user expects to see the term "Work Order".
 
-### Event fields are:
+## Event fields are:
 - Name
 - Type (vandalism, update poster, etc. reference to `EventTypes` table)
 - Status
@@ -17,7 +17,7 @@ Note that currently is for internally using only. The user expects to see the te
 Note: there is no deadline column in events table.
 The deadline is auto calculated by `Schedule date` + `Evnt.EventType.Deadline`.
 
-### Action fields are:
+## Action fields are:
 - Type (change poster, update flag, fix something, clean, etc. reference to ActionTypes table)
 - EventId (nullable. reference to Events table)
 - Stop
@@ -26,7 +26,7 @@ The deadline is auto calculated by `Schedule date` + `Evnt.EventType.Deadline`.
 - Execution Date (null by default. Auto generated value when the maintainer executes the action)
 - Execute user (auto generated)
 
-### Action Comments:
+## Action Comments:
 Each `action` can contain comments.
 The first comment can the user create when he creates the `action`. Additional comments can be added by users.
 
@@ -35,7 +35,7 @@ The first comment can the user create when he creates the `action`. Additional c
 - CommentDate
 - Content
 
-### Action media:
+## Action media:
 Each `action` can contain media items (pictures, video)
 The files are saved in the file system, but there is also a table to manage them.
 
@@ -44,13 +44,13 @@ The files are saved in the file system, but there is also a table to manage them
 - Upload date
 - Path (local path in the file system)
 
-#### Event Status History
+## Event Status History
 - EventId
 - Status
 - Change Date
 - Comments
 
-### Config tables
+## Config tables
 
 #### Event types
 - Name
@@ -61,3 +61,18 @@ The files are saved in the file system, but there is also a table to manage them
 - Name
 - Is related to route (Boolean)
 - Can open by user
+
+## Enums
+
+#### Event status
+- Draft (Value = 0, default value)
+- WaitToReview
+- WaitToMaintainerData
+- Planned
+- WaitToAdminData
+- WaitToExecApprove
+- ExecApproved
+- Done
+- DoneApproved
+- DoneRejected
+- Cancled
