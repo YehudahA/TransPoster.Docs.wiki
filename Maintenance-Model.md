@@ -59,3 +59,8 @@ The files are saved in the file system, but there is also a table to manage them
 - Name
 - Deadline days (int)
 - Extend Deadline (bool. Extends the deadline by 24 hrs for every 50 actions)
+
+#### Action Types
+- Name
+- Is related to route (Boolean)
+- Can open by user
