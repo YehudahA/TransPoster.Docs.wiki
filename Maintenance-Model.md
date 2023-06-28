@@ -58,4 +58,4 @@ The files are saved in the file system, but there is also a table to manage them
 #### Event types
 - Name
 - Deadline days (int)
-- Extend Deadline (bool. Extends the deadline if there are a lot of actions in the event)
+- Extend Deadline (bool. Extends the deadline by 24 hrs for every 50 actions)
