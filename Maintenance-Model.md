@@ -88,4 +88,4 @@ The files are saved in the file system, but there is also a table to manage them
 - Done
 - DoneApproved
 - DoneRejected
-- Cancled
+- Canceled
