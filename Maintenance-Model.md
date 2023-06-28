@@ -4,18 +4,31 @@ A small note: For convenience, I shorten the term `workOrder` to `Action`, to av
 Note that currently is for internally using only. The user expects to see the term "Work Order".
 
 ## Event fields are:
-- Name
-- Type (vandalism, update poster, etc. reference to `EventTypes` table)
-- Status
-- Scheduled date (nullable)
-- Maintainer (reference to `maintainers` table)
-- Comments
-- Create Date (Auto generated value, without UI)
-- Creator (user. Auto generated value, without UI)
-- Last Change (reference to `EventStatusChanges` table)
 
-Note: there is no deadline column in events table.
-The deadline is auto calculated by `Schedule date` + `Evnt.EventType.Deadline`.
+#### Editable fields:
+
+- Name (required)
+- Type (required. reference to `EventTypes` table)
+- Scheduled date (nullable)
+- Comments
+
+#### Auto generated
+- Maintainer (reference to `Maintainers` table)
+- Status
+- Creation Date
+- Creator User
+- Last Status Change (reference to `EventStatusChanges` table)
+
+#### Notes: 
+
+1. `Scheduled date`: There is no deadline column in events table. The deadline is auto calculated by `Schedule date` + `Evnt.EventType.Deadline`.
+
+2. `Maintainer`: When the user creates the event with Stops, the maintainer set by `Stops.MainteinerId`. If there are stops of more than one maintainer, separated events will be created for each maintainer.
+
+3. When the user wants to add `Actions` to an existing event, he can add only the `Stops` that belonging to the event maintainer.
+
+4. `Status`: The event added to the database with default value: `EventStatus.Draft = 0`.
+Change status of the event is a major thing and it saved in `EventStatusChanges` table.
 
 ## Action fields are:
 - Type (change poster, update flag, fix something, clean, etc. reference to ActionTypes table)
