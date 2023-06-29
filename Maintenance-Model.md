@@ -31,11 +31,21 @@ Note that currently is for internally using only. The user expects to see the te
 Change status of the event is a major thing and it saved in `EventStatusChanges` table.
 
 ## Action fields are:
-- Type (change poster, update flag, fix something, clean, etc. reference to ActionTypes table)
+
+#### Setup:
+- ActionTypeId (change poster, update flag, fix something, clean, etc. reference to ActionTypes table)
 - EventId (nullable. reference to Events table)
-- Stop
+- StopId (can be a main stop as well as stubstop)
+- RouteId (optional)
+
+#### Stop fields:
+- Address
+- City
+- Lon
+- Lat
+
+#### Done:
 - Is Done (Boolean)
-- Comments (Actually, saved in a separated table. See below)
 - Execution Date (null by default. Auto generated value when the maintainer executes the action)
 - Execute user (auto generated)
 
