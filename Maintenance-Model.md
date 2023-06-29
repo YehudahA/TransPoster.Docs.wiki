@@ -83,7 +83,7 @@ The files are saved in the file system, but there is also a table to manage them
 #### Action Types
 - Name
 - Is related to route (Boolean)
-- Can open by user
+- Can open by user (Boolean)
 
 ## Enums
 
