@@ -1,9 +1,3 @@
-BREAKING: There is new marker type: Funicular .
-
-Also, I think it's better to remove "תחנות" (stations). So, instead of "תחנות רכבת", we will write "רכבת".
-
-Here is the summery of all special stops.
-
 | JSON Key  | Hebrew Legend | Arabic Legend | Icon | Sample JSON file
 | ------------- | ------------- | ------------- | ---------- | ---------- |
 | `Train`  | רכבת | قطار  |  ![image](https://github.com/turulin/ud-stop-poster/assets/12732432/6ffcba27-2ae3-415a-a09b-f4b48ae9b090) | [463.txt](https://github.com/turulin/ud-stop-poster/files/12402921/463.txt)
